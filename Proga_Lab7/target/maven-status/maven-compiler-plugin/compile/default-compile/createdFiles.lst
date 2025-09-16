@@ -1,0 +1,16 @@
+common\data\Difficulty.class
+common\data\Discipline.class
+server\database\LabWorkDAO.class
+common\network\CommandResponse.class
+server\auth\PasswordHasher.class
+client\Client.class
+server\managers\CollectionManager.class
+common\data\User.class
+common\data\Coordinates.class
+common\data\LabWork.class
+client\ConsoleUI.class
+common\network\CommandRequest.class
+server\database\DatabaseManager.class
+server\database\UserDAO.class
+server\Server.class
+server\commands\CommandExecutor.class

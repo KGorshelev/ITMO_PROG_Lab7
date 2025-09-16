@@ -1,0 +1,16 @@
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\client\Client.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\client\ConsoleUI.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\data\Coordinates.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\data\Difficulty.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\data\Discipline.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\data\LabWork.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\data\User.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\network\CommandRequest.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\common\network\CommandResponse.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\auth\PasswordHasher.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\commands\CommandExecutor.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\database\DatabaseManager.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\database\LabWorkDAO.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\database\UserDAO.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\managers\CollectionManager.java
+C:\Учеба\ИТМО\Программирование\Proga_Lab7\src\main\java\server\Server.java
